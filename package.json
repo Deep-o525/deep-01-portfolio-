@@ -1,0 +1,9 @@
+{
+  "name": "deep-the-digital-experience",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deep Chauhan's cinematic 3D scroll-storytelling developer portfolio (custom WebGL2 engine, React UI).",
+  "scripts": { "build": "node build.mjs", "test": "node test-algos.mjs" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}
